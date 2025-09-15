@@ -1,0 +1,35 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "customer-1",
+      "description": "A smiling person looking at the camera",
+      "imageUrl": "https://picsum.photos/seed/101/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "customer-2",
+      "description": "A person working on a laptop",
+      "imageUrl": "https://picsum.photos/seed/102/100/100",
+      "imageHint": "person working"
+    },
+    {
+      "id": "customer-3",
+      "description": "A person in a professional setting",
+      "imageUrl": "https://picsum.photos/seed/103/100/100",
+      "imageHint": "professional person"
+    },
+    {
+      "id": "customer-4",
+      "description": "A person outdoors",
+      "imageUrl": "https://picsum.photos/seed/104/100/100",
+      "imageHint": "person outdoor"
+    },
+    {
+      "id": "customer-5",
+      "description": "A person with a creative background",
+      "imageUrl": "https://picsum.photos/seed/105/100/100",
+      "imageHint": "creative portrait"
+    }
+  ]
+}

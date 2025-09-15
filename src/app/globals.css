@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 285 43% 95%; /* Very light Lavender */
+    --foreground: 275 25% 15%; /* Darker purple for text */
+    --card: 0 0% 100%; /* White cards to pop */
+    --card-foreground: 275 25% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 275 25% 15%;
+    --primary: 275 100% 25%; /* Dark Indigo */
+    --primary-foreground: 0 0% 98%; /* White text on primary */
+    --secondary: 285 43% 90%; /* Lighter lavender for secondary elements */
+    --secondary-foreground: 275 100% 25%;
+    --muted: 285 43% 90%;
+    --muted-foreground: 275 20% 50%; /* Muted purple */
+    --accent: 283 44% 50%; /* Soft violet */
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 285 20% 88%;
+    --input: 285 20% 88%;
+    --ring: 283 44% 50%;
+    --radius: 0.5rem;
+    --chart-1: 275 100% 25%;
+    --chart-2: 283 44% 50%;
+    --chart-3: 285 43% 70%;
+    --chart-4: 275 50% 50%;
+    --chart-5: 283 30% 60%;
+
+    /* Sidebar colors */
+    --sidebar-background: 276 45% 12%; /* Even darker indigo for sidebar */
+    --sidebar-foreground: 285 20% 88%;
+    --sidebar-accent: 275 100% 25%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 275 100% 20%;
+    --sidebar-ring: 283 44% 50%;
+  }
+
+  .dark {
+    --background: 276 45% 8%; /* Very dark indigo */
+    --foreground: 285 20% 88%; /* Light lavenderish text */
+    --card: 276 45% 12%;
+    --card-foreground: 285 20% 88%;
+    --popover: 276 45% 8%;
+    --popover-foreground: 285 20% 88%;
+    --primary: 283 44% 60%; /* Brighter violet for dark mode primary */
+    --primary-foreground: 276 45% 8%;
+    --secondary: 276 45% 15%;
+    --secondary-foreground: 285 20% 88%;
+    --muted: 276 45% 15%;
+    --muted-foreground: 285 20% 60%;
+    --accent: 283 44% 50%; /* Soft violet can stay */
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 276 45% 15%;
+    --input: 276 45% 15%;
+    --ring: 283 44% 60%;
+    --chart-1: 283 44% 60%;
+    --chart-2: 275 80% 70%;
+    --chart-3: 285 30% 50%;
+    --chart-4: 275 50% 60%;
+    --chart-5: 283 20% 70%;
+    
+    /* Sidebar colors for dark theme can be same as main */
+    --sidebar-background: 276 45% 12%;
+    --sidebar-foreground: 285 20% 88%;
+    --sidebar-accent: 283 44% 50%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 276 45% 15%;
+    --sidebar-ring: 283 44% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
